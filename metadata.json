@@ -1,0 +1,6 @@
+{
+  "name": "استوديو صَوت",
+  "description": "استوديو عربي احترافي لتوليد وتحرير التعليق الصوتي الإعلاني باللهجة المصرية القاهرية مع معالجة الوقفات والماستر وتصدير MP3 و WAV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
